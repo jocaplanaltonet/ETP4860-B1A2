@@ -1,0 +1,21 @@
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache / ambientes locais caso surjam scripts auxiliares no futuro
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
